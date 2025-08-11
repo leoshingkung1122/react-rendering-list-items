@@ -1,13 +1,17 @@
-import "./App.css";
+import movies from "./data/movies";           
+import MovieCard from "./components/MovieCard";
 
-function App() {
+
+export default function App() {
   return (
-    <div className="App">
+    <main className="container">
+      <h1 className="page-title">Movie List Section</h1>
+
       <section className="movie-list-section">
-        {/* Render Movie Lists Here */}
+        {movies.map((m) => (
+          <MovieCard key={`${m.title}-${m.year}`} movie={m} />
+        ))}
       </section>
-    </div>
+    </main>
   );
 }
-
-export default App;

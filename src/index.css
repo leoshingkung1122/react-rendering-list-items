@@ -14,3 +14,80 @@
   -moz-osx-font-smoothing: grayscale;
   -webkit-text-size-adjust: 100%;
 }
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.page-title {
+  max-width: 400px; 
+  margin: 0 auto 16px; 
+  text-align: center;
+}
+
+
+.movie-list-section{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  align-items:center;     
+  width:100%;
+}
+
+
+
+.movie-card{
+  width: 420px; 
+  height:250px;
+  background:#fff; color:#181818;
+  border-radius:10px; display:flex; gap:12px;
+  padding:20px 14px;
+  box-shadow:0 4px 40px rgba(145,124,124,.25);
+}
+.poster{ width:102px; height:100px; object-fit:cover; border-radius:10px; }
+
+
+.movie-info{ 
+  flex:1;
+  flex-direction: column;
+  display: flex;
+ }
+
+
+.movie-info p{
+  margin:6px 0;
+  font-weight:400;
+  font-size:20px;
+  line-height:18px;   
+  letter-spacing:0;
+  color:#181818;
+  
+}
+
+
+.movie-info .title-line{
+  font-weight:700;   
+}
+
+
+.label{ font-weight:600; margin-right:8px; } 
+.value{ font-weight:400; }
+
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+
+.genre-chip{
+  background:#EAAC99; color:#181818;
+  border-radius:12px; padding:4px 10px; font-size:14px;
+}
